@@ -34,13 +34,13 @@ A sequence of key objectives (KO1-KO7; the former KO2 was merged into KO1 and KO
 | `KO1_AM_somatic_vs_germline.ipynb` | Compares AlphaMissense score distributions between somatic and germline variants, genome-wide and in the four canonical driver genes (Figure 1) |
 | `KO3_AM_vs_BLOSUM62.ipynb` | Compares AlphaMissense against BLOSUM62 as a diagnostic score |
 | `KO4_domain_AM_3D.ipynb` | Maps pathogenicity scores and mutation hotspots onto protein domains and 3D structures |
-| `KO5_AM_threshold_classifier.ipynb` | Builds a single-feature AlphaMissense-threshold classifier for PDAC vs. healthy; selects the highly pathogenic hotspots and driver-like genes (Figure 6) |
+| `KO5_AM_threshold_classifier.ipynb` | Builds a single-feature AlphaMissense-threshold classifier for PDAC vs. healthy; selects the highly pathogenic hotspots and driver-like genes (Figures 3 and 6) |
 | `KO6_1_Unsupervised_PCA.ipynb` | Unsupervised PCA/clustering on gene- and pathway-level mutation features |
 | `KO6_2_LDA_Overfit.ipynb` | Full-data (overfit) LDA used for pathway feature selection and ranking |
 | `KO6_3_Healthy_PDAC_LDA.ipynb` | Cross-validated pathway-level LDA classifier, Healthy vs. PDAC |
 | `KO6_4_Classical_Basal_LDA.ipynb` | Cross-validated pathway-level LDA classifier, Classical vs. Basal-like subtype |
-| `KO6_5_Scatter_Plot.ipynb` | Combined 2D view of both LDA discriminant scores across all individuals |
-| `KO7_Model_Overview.ipynb` | Consolidated comparison of all classifiers across both diagnostic tasks |
+| `KO6_5_Scatter_Plot.ipynb` | Combined 2D view of both LDA discriminant scores across all individuals, with the two confusion matrices (Figure 4) |
+| `KO7_Model_Overview.ipynb` | Consolidated comparison of all classifiers across both diagnostic tasks (Figure 5) |
 | `domain_annotations.yaml` | Protein domain and color configuration for KRAS, TP53, SMAD4, and CDKN2A |
 
 ## Data sources
