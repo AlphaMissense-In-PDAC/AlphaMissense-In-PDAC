@@ -1,10 +1,8 @@
 cff-version: 1.2.0
 message: >-
-  If you use this software, please cite it as below. This is a
-  placeholder citation for the code itself; it will be updated once
-  the associated research is published.
+  If you use this software, please cite it as below.
 type: software
-title: "AlphaMissense in Pancreatic Ductal Adenocarcinoma (PDAC)"
+title: "AlphaMissense Advances Precision Oncology in Pancreatic Ductal Adenocarcinoma"
 authors:
   - family-names: "van der Sommen"
     given-names: "Felix"
@@ -14,6 +12,6 @@ authors:
     given-names: "Daan"
     email: daan.eeltink@gmail.com
     orcid: "https://orcid.org/0009-0000-2138-3336"
-date-released: 2026-07-13
+date-released: 2026-12-25
 url: "https://github.com/AlphaMissense-In-PDAC/AlphaMissense-In-PDAC"
 license: MIT
