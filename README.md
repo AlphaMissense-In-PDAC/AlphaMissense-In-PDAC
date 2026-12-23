@@ -32,14 +32,14 @@ A sequence of key objectives (KO1-KO7; the former KO2 was merged into KO1 and KO
 | Notebook | Purpose |
 |---|---|
 | `KO1_AM_somatic_vs_germline.ipynb` | Compares AlphaMissense score distributions between somatic and germline variants, genome-wide and in the four canonical driver genes (Figure 1) |
-| `KO3_AM_vs_BLOSUM62.ipynb` | Compares AlphaMissense against BLOSUM62 as a diagnostic score |
-| `KO4_domain_AM_3D.ipynb` | Maps pathogenicity scores and mutation hotspots onto protein domains and 3D structures |
+| `KO3_AM_vs_BLOSUM62.ipynb` | Compares AlphaMissense against BLOSUM62 as a diagnostic score (Figure S1, Table S1) |
+| `KO4_domain_AM_3D.ipynb` | Maps pathogenicity scores and mutation hotspots onto protein domains and 3D structures (Figures 2 and S4) |
 | `KO5_AM_threshold_classifier.ipynb` | Builds a single-feature AlphaMissense-threshold classifier for PDAC vs. healthy; selects the highly pathogenic hotspots and driver-like genes (Figures 3 and 6) |
-| `KO6_1_Unsupervised_PCA.ipynb` | Unsupervised PCA/clustering on gene- and pathway-level mutation features |
+| `KO6_1_Unsupervised_PCA.ipynb` | Unsupervised PCA/clustering on gene- and pathway-level mutation features (exploratory; no paper figure) |
 | `KO6_2_LDA_Overfit.ipynb` | Full-data (overfit) LDA used for pathway feature selection and ranking |
 | `KO6_3_Healthy_PDAC_LDA.ipynb` | Cross-validated pathway-level LDA classifier, Healthy vs. PDAC |
 | `KO6_4_Classical_Basal_LDA.ipynb` | Cross-validated pathway-level LDA classifier, Classical vs. Basal-like subtype |
-| `KO6_5_Scatter_Plot.ipynb` | Combined 2D view of both LDA discriminant scores across all individuals, with the two confusion matrices (Figure 4) |
+| `KO6_5_Scatter_Plot.ipynb` | Combined 2D view of both LDA discriminant scores across all individuals, with the two confusion matrices; also assembles the supplementary performance and pathway-weight figures (Figures 4, S2 and S3) |
 | `KO7_Model_Overview.ipynb` | Consolidated comparison of all classifiers across both diagnostic tasks (Figure 5) |
 | `domain_annotations.yaml` | Protein domain and color configuration for KRAS, TP53, SMAD4, and CDKN2A |
 
@@ -49,9 +49,9 @@ A sequence of key objectives (KO1-KO7; the former KO2 was merged into KO1 and KO
 - **1000 Genomes Project** germline variants, 2022 high-coverage phased release
 - **AlphaMissense** hg38 pathogenicity scores ([Zenodo record 10813168](https://zenodo.org/records/10813168))
   - The full table as used here (`alphamissense_hg38.parquet`, 564 MB) is archived with this project's data at [doi.org/10.5281/zenodo.24132119](https://doi.org/10.5281/zenodo.24132119). KO4 reads a small subset shipped in `3_Data/`, built by `1_Pipeline/5_AM_KO4_Subset.ipynb`.
-- **Reactome** and **MSigDB Hallmark** gene sets, for pathway-level feature construction
+- **Reactome** and **MSigDB Hallmark** gene sets, for pathway-level feature construction. The Hallmark library is frozen in `3_Data/hallmark_msigdb_2020.json` so results cannot drift when Enrichr updates it; delete the file to refetch.
 
-Data file paths referenced in the notebooks are specific to the machine they were developed on and will need to be adjusted locally before rerunning any notebook.
+All notebook paths are relative to the repository, so the analyses in `2_Analyses/` run as-is. Generated caches and intermediate results are written to `results/` (gitignored); the pipeline notebooks download their raw inputs into `3_Data/raw/` (also gitignored).
 
 ## Requirements
 
