@@ -48,7 +48,7 @@ A sequence of key objectives (KO1-KO7; the former KO2 was merged into KO1 and KO
 - **TCGA-PAAD** somatic mutations, via cBioPortal (GRCh38)
 - **1000 Genomes Project** germline variants, 2022 high-coverage phased release
 - **AlphaMissense** hg38 pathogenicity scores ([Zenodo record 10813168](https://zenodo.org/records/10813168))
-  - The full table as used here (`alphamissense_hg38.parquet`, 564 MB) is archived with this project's data at [doi.org/10.5281/zenodo.24132119](https://doi.org/10.5281/zenodo.24132119). KO4 reads a small subset shipped in `3_Data/`, built by `1_Pipeline/5_AM_KO4_Subset.ipynb`.
+  - The full table as used here (`alphamissense_hg38.parquet`, 564 MB) is archived with this project's data at [doi.org/10.5281/zenodo.24132119](https://doi.org/10.5281/zenodo.24132119). KO4 reads a small subset shipped in `3_Data/`, built by `1_Pipeline/5_AM_Driver_Subset.ipynb`.
 - **Reactome** and **MSigDB Hallmark** gene sets, for pathway-level feature construction. The Hallmark library is frozen in `3_Data/hallmark_msigdb_2020.json` so results cannot drift when Enrichr updates it; delete the file to refetch.
 
 All notebook paths are relative to the repository, so the analyses in `2_Analyses/` run as-is. Generated caches and intermediate results are written to `results/` (gitignored); the pipeline notebooks download their raw inputs into `3_Data/raw/` (also gitignored).
