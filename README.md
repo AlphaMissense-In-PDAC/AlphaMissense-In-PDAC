@@ -77,7 +77,7 @@ If you use this work, please cite it as:
 
 ```bibtex
 @software{vandersommen_eeltink_alphamissense_pdac_2026,
-  author = {van der Sommen, F. J. V. and Eeltink, D. A. J.},
+  author = {van der Sommen, F. J. and Eeltink, D. A. J.},
   title  = {AlphaMissense Advances Precision Oncology in Pancreatic Ductal Adenocarcinoma},
   year   = {2026},
   url    = {https://github.com/AlphaMissense-In-PDAC/AlphaMissense-In-PDAC}
