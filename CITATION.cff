@@ -5,11 +5,11 @@ type: software
 title: "AlphaMissense Advances Precision Oncology in Pancreatic Ductal Adenocarcinoma"
 authors:
   - family-names: "van der Sommen"
-    given-names: "Felix"
+    given-names: "FJ"
     email: felixvandersommen@gmail.com
     orcid: "https://orcid.org/0009-0009-2177-3874"
   - family-names: "Eeltink"
-    given-names: "Daan"
+    given-names: "DAJ"
     email: daan.eeltink@gmail.com
     orcid: "https://orcid.org/0009-0000-2138-3336"
 date-released: 2026-12-25
