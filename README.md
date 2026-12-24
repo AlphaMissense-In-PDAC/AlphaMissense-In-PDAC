@@ -58,8 +58,7 @@ Everything the analysis notebooks need, shipped with the repository.
 | `structures/` | AlphaFold DB models of the four driver proteins |
 
 ### `Figures/`
-The ten publication figures in pdf, png and svg. The PyMOL
-intermediates in `Figures/3D_renders/` are not tracked.
+The ten publication figures in pdf, png and svg.
 
 ## Data sources
 
@@ -78,7 +77,7 @@ If you use this work, please cite it as:
 
 ```bibtex
 @software{vandersommen_eeltink_alphamissense_pdac_2026,
-  author = {van der Sommen, Felix and Eeltink, Daan},
+  author = {van der Sommen, F. J. V. and Eeltink, D. A. J.},
   title  = {AlphaMissense Advances Precision Oncology in Pancreatic Ductal Adenocarcinoma},
   year   = {2026},
   url    = {https://github.com/AlphaMissense-In-PDAC/AlphaMissense-In-PDAC}
