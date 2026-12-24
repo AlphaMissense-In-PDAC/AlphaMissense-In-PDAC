@@ -73,7 +73,7 @@ The ten publication figures in pdf, png and svg.
 
 If you use this work, please cite it as:
 
-> van der Sommen, F. & Eeltink, D. (2026). *AlphaMissense in Pancreatic Ductal Adenocarcinoma (PDAC)* [Software]. GitHub. https://github.com/AlphaMissense-In-PDAC/AlphaMissense-In-PDAC
+> van der Sommen, F. J. & Eeltink, D. A. J. (2026). *AlphaMissense in Pancreatic Ductal Adenocarcinoma (PDAC)* [Software]. GitHub. https://github.com/AlphaMissense-In-PDAC/AlphaMissense-In-PDAC
 
 ```bibtex
 @software{vandersommen_eeltink_alphamissense_pdac_2026,
